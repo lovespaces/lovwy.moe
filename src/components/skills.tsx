@@ -7,8 +7,8 @@ function Skills() {
                 <p className="underline">skills</p>
                 <div className="flex-1 flex flex-col justify-center">
                     <p>TypeScript, Python</p>
-                    <p className="mt-2 font-mp1">実用英語検定2級</p>
-                    <p className="font-mp1">FE 合格</p>
+                    <p className="mt-2 font-mp1">実用英語検定2級 (2022)</p>
+                    <p className="font-mp1">FE 合格 (2024)</p>
                 </div>
                 <img src={normal} alt="normal_aboutme" className="hidden md:inline object-contain pointer-events-none select-none touch-none" />
             </div>
